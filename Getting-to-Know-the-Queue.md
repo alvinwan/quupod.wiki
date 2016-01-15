@@ -1,5 +1,5 @@
 #Getting to Know the Queue
-> This is effectively a list of questions of you may have, with my answers. If you're instead looking for a list of features, here is the [feature index](https://github.com/CS70/ohquu/wiki/Feature-Index)?
+> This is effectively a list of questions of you may have, with my answers. If you're instead looking for a list of features, here is the [feature index](https://github.com/CS70/ohquu/wiki/Feature-Index).
 
 ##Why?
 
