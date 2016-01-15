@@ -4,7 +4,7 @@
 
 For both the students and the course staff, this app features a few benefits:
 
-- Everyone can sign in with Google and immediately start using the app, without having to register an account.
+- Everyone can sign in with Google and immediately start using the app, without having to register an account. Students and staff alike.
 - Everyone can see an estimated wait time, based on staff members present and activity in the past 3 hours. This can be used to determine how many more staff members are needed.
 - Students can see which and how many staff members are actively processing requests.
 - Staff can configure request categories and have the option to prioritize some request types over others.
