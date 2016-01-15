@@ -1,18 +1,12 @@
 #Feature Index
 
-##Basic Configuration
+##Deployment
 
-###Name
-This is your application name.
+###Apache
+This repository comes with a WSGI script `index.wsgi` and Apache configuration file `queue.conf` for deployment with Apache. Simply symlink or copy the apache configuration file into `/etc/apache2/sites-available/`, and then activate the queue's configuration using `sudo a2ensite queue`.
 
-###Description
-This is your application description. If the "Large Banner" option is enabled, this will be displayed on the queue's home page.
-
-###URL
-This is your course website URL. If the "Large Banner" option is enabled, this will be displayed on the queue's home page.
-
-###Large Banner
-This is a relatively large banner on the frontpage including your course description and URL. It's largely an unnecessary aesthetic, so it is disabled by default.
+###Heroku
+This repository comes with a `Procfile` and `runtime.txt` for immediate deployment to Heroku. With a local installation of the Heroku client library, run `heroku create` and `git push heroku master` to deploy.
 
 ##Security
 
@@ -49,3 +43,17 @@ Enable to allow users to select a location for each request.
 
 ###Locations
 Manually specify a list of locations. Only takes effect if "Location Selection" is enabled. Otherwise, users can enter any location. This could be useful if students, say, specify the different parts of the Woz Lounge.
+
+##Basic Configuration
+
+###Name
+This is your application name.
+
+###Description
+This is your application description. If the "Large Banner" option is enabled, this will be displayed on the queue's home page.
+
+###URL
+This is your course website URL. If the "Large Banner" option is enabled, this will be displayed on the queue's home page.
+
+###Large Banner
+This is a relatively large banner on the frontpage including your course description and URL. It's largely an unnecessary aesthetic, so it is disabled by default.
