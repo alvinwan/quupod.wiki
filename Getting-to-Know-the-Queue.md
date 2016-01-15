@@ -1,5 +1,4 @@
 #Getting to Know the Queue
-This document will explain basic usage and the pros for using this queue.
 
 ##Why?
 
