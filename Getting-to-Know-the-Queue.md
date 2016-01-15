@@ -23,7 +23,7 @@ Only non-admin users can request help. Anonymous users may or may not be able to
 After logging in, click on the "start helping" button in the bottom-right of your screen. If your app has the locations option enabled, you'll be greeted with a list of locations. Select your location to start helping requests at that location.
 
 ###Do I need to configure anything to get it working?
-Not at all. The app's defaults are all workable, long-term solutions.
+The only requirement is a Google Client ID for Google signins. If we're already in touch, I will get this setup for you. If we're not in touch, feel free to email me at alvinwan[at]ischool.berkeley.edu.
 
 ##Getting Started
 
