@@ -30,4 +30,4 @@ Not at all. The app's defaults are all workable, long-term solutions.
 You can find a prototype at [http://ohquu.herokuapp.com](http://ohquu.herokuapp.com)!
 
 ###How do I get it setup?
-If you're a sysadmin or a professor with some time, the README contains [instructions](https://github.com/CS70/ohquu#installation). Otherwise, email me at alvinwan@ischool.b[...].edu, and I'll get it setup for your course.
+If you're a sysadmin or a professor with some time, the README contains [instructions](https://github.com/CS70/ohquu#installation). Otherwise, email me at alvinwan[at]ischool.berkeley.edu, and I'll get it setup for your course.
