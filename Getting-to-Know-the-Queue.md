@@ -27,7 +27,7 @@ Not at all. The app's defaults are all workable, long-term solutions.
 ##Getting Started
 
 ###I'm not convinced. I'd like to try it.
-You can find a prototype at [http://ohquu.herokuapp.com](http://ohquu.herokuapp.com)!
+You can find a working installation at [http://ohquu.herokuapp.com](http://ohquu.herokuapp.com)! If I've already added you as an admin, you can login with Google to start using the admin features. Just make sure the email you authenticate with, is the email I specified in the email. No additional verification required.
 
 ###How do I get it setup?
 If you're a sysadmin or a professor with some time, the README contains [instructions](https://github.com/CS70/ohquu#installation). Otherwise, email me at alvinwan[at]ischool.berkeley.edu, and I'll get it setup for your course.
