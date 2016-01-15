@@ -8,6 +8,14 @@ This repository comes with a WSGI script `index.wsgi` and Apache2 configuration 
 ###Heroku
 This repository comes with a `Procfile` and `runtime.txt` for immediate deployment to Heroku. With a local installation of the Heroku client library, run `heroku create` and `git push heroku master` to deploy.
 
+##Conveniences
+
+###Estimated Wait
+Based on past wait times, the queue offers an estimated wait time. Staff can use this to gauge the amount of help needed.
+
+###Live Updates
+All public-facing queues and the admin help screen will show live updates, polling silently and updating when necessary.
+
 ##Security
 
 ###Google Login
