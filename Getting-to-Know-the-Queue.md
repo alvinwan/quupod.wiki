@@ -1,4 +1,5 @@
 #Getting to Know the Queue
+Are you looking for a [feature index](https://github.com/CS70/ohquu/wiki/Feature-Index)?
 
 ##Why?
 
