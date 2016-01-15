@@ -19,6 +19,9 @@ This is a misnomer; it is disabled by default. This is the built-in login and re
 ###Require Login
 Require users to login before submitting requests. This is disabled by default, so user can get started submitting requests without logging in.
 
+###Application Secret
+See `config.cfg` (or the original [`default-config.cfg`](https://github.com/CS70/ohquu/blob/master/default-config.cfg)) to change the application secret.
+
 ##Request Configuration
 
 ###Inquiry Types
