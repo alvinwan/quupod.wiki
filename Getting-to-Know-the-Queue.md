@@ -20,3 +20,14 @@ Only non-admin users can request help. Anonymous users may or may not be able to
 
 ###How do I process the queue?
 After logging in, click on the "start helping" button in the bottom-right of your screen. If your app has the locations option enabled, you'll be greeted with a list of locations. Select your location to start helping requests at that location.
+
+###Do I need to configure anything to get it working?
+Not at all. The app's defaults are all workable, long-term solutions.
+
+##Getting Started
+
+###I'm not convinced. I'd like to try it.
+You can find a prototype at [http://ohquu.herokuapp.com](http://ohquu.herokuapp.com)!
+
+###How do I get it setup?
+If you're a sysadmin or a professor with some time, the README contains [instructions](https://github.com/CS70/ohquu#installation). Otherwise, email me at alvinwan@ischool.b[...].edu, and I'll get it setup for your course.
