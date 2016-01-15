@@ -2,8 +2,8 @@
 
 ##Deployment
 
-###Apache
-This repository comes with a WSGI script `index.wsgi` and Apache configuration file `queue.conf` for deployment with Apache. Simply symlink or copy the apache configuration file into `/etc/apache2/sites-available/`, and then activate the queue's configuration using `sudo a2ensite queue`.
+###Apache2
+This repository comes with a WSGI script `index.wsgi` and Apache2 configuration file `queue.conf` for deployment with Apache2. Simply symlink or copy the apache configuration file into `/etc/apache2/sites-available/`, and then activate the queue's configuration using `sudo a2ensite queue`.
 
 ###Heroku
 This repository comes with a `Procfile` and `runtime.txt` for immediate deployment to Heroku. With a local installation of the Heroku client library, run `heroku create` and `git push heroku master` to deploy.
