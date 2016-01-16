@@ -16,6 +16,9 @@ Based on past wait times, the queue offers an estimated wait time. Staff can use
 ###Live Updates
 All public-facing queues and the admin help screen will show live updates, polling silently and updating when necessary.
 
+###"Delay" Option
+If a staff member feels ill-equipped to address an inquiry, he/she may click "delay" a request to defer it to the next staff member tending to the queue. Students may also request to be delayed.
+
 ##Security
 
 ###Google Login
